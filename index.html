@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>ResumeAI – ATS Checker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>ResumeAI</h1>
+<p>Upload Resume (PDF/DOCX)</p>
+<input type="file" id="resume">
+<p>Or Enter Job Role</p>
+<input type="text" id="role" placeholder="e.g. Frontend Developer">
+<button onclick="analyze()">Analyze Resume</button>
+
+<canvas id="chart"></canvas>
+<h2 id="score"></h2>
+<div id="report"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
